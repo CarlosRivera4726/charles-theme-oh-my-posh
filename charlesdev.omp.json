@@ -44,25 +44,5 @@
         }
       ]
     }
-  ],
-  "tooltips_action": "extend",
-  "tooltips": [
-    {
-      "type": "git",
-      "tips": [
-        "git",
-        "g"
-      ],
-      "style": "diamond",
-      "foreground": "#50fa7b",
-      "background": "transparent",
-      "leading_diamond": "",
-      "trailing_diamond": "",
-      "template": "{{ .HEAD }}{{ if .Staging.Changed }}  {{ .Staging.String }}{{ end }}{{ if and (.Working.Changed) (.Staging.Changed) }} |{{ end }}{{ if .Working.Changed }}  {{ .Working.String }}{{ end }}",
-      "options": {
-        "fetch_status": true,
-        "fetch_upstream_icon": true
-      }
-    }
   ]
 }
